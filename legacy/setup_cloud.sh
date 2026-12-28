@@ -2,6 +2,7 @@
 # On a new cloud CPU workspace, not Zara's laptop. No API keys, billing, or GPU needed.
 set -euo pipefail
 cd "$(dirname "$0")"
+if [[ ! -f qwenrun/epoch-2/adapter_model.safetensors ]]; then gzip -dk qwenrun/epoch-2/adapter_model.safetensors.gz; fi
 python -m venv .venv
 .venv/bin/python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.7.1'
 .venv/bin/python -m pip install 'transformers==4.51.3' 'peft==0.15.2' 'safetensors>=0.5.3'
