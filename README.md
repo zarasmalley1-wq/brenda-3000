@@ -2,7 +2,7 @@
 
 **Everyone has an AI assistant. Brenda has you.**
 
-A fictional, vain, tacky digital receptionist that turns harmless requests into absurd jobs for the human. Built December 28, 2026 for Fly.io Hack-mas, targeting the **Ugliest Sweater Award**. AI assistance used. This release is a tested **offline deployment candidate**, not yet an entered or live Fly project. Actual Sprite deployment and real GitHub connector action are tracked separately; the archive is an offline checkpoint.
+A fictional, vain, tacky digital receptionist that turns harmless requests into absurd jobs for the human. Built December 28, 2026 for Fly.io Hack-mas, targeting the **Ugliest Sweater Award**. AI assistance used. **Live proof (28 December 2026):** [Public Sprite demo](https://brenda-3000-caoum.sprites.app) runs the original LoRA on Fly.io Sprites 2. The benchmark verified the adapter and base checksums, 8 CPU, 7.8 GiB RAM, 3.12 GiB peak RSS, 12.82 tokens/s and 2.178s median reply generation over three preset prompts. A real owner-approved model-selected task was created and assigned through the GitHub connector: [issue #1](https://github.com/zarasmalley1-wq/brenda-3000/issues/1). External unauthenticated approval returned HTTP 403. GitHub gateway permits only this repository metadata and issues endpoints; unrelated endpoints returned 403. No paid card or model API. Submission not yet sent. The no-card credit is temporary and the live demo may stop when it expires.
 
 ## What makes it an agent?
 
@@ -54,7 +54,7 @@ The only configured repository is `zarasmalley1-wq/brenda-3000`; assignee `zaras
 
 The connector discovery uses `sprite-env connectors find github`, only a connected gateway matching the official Sprites endpoint and fixed GitHub repository; it does not accept browser-supplied destination, credentials, or content. Never paste real API keys into chat.
 
-## Fly deployment (owner-assisted; not executed here)
+## Reproduce the Fly deployment (owner-assisted)
 
 See [full official Sprites 2 quickstart](https://docs.fly.io/sprites/quickstart), [connector instructions](https://docs.fly.io/sprites/sprites-2/connectors), [pricing](https://docs.fly.io/sprites/sprites-2/overview) and [free-plan terms](https://docs.fly.io/about/free-plan).
 
@@ -66,7 +66,7 @@ See [full official Sprites 2 quickstart](https://docs.fly.io/sprites/quickstart)
 4. Owner runs `bash configure_sprite.sh` interactively, using its exact HTTPS `https://NAME-ORGCODE.sprites.app` main URL and a newly chosen private demo-only password (>=24 random characters). Never paste that password into chats, screenshots or repo. The config is written mode 0600 in ignored `state/owner.env`.
 5. Register the service in the Sprite shell with its exact absolute path:
    ```sh
-   sprite-env service register http --port 8080 --protocol http -- /absolute/path/to/brenda-3000/start_sprite.sh
+   sprite-env services create http --http-port 8080 -- /absolute/path/to/brenda-3000/start_sprite.sh
    ```
    Keep URL private until benchmark, billing and access validation pass. Test status (actual model label, source, unsafe request rejection) using owner login. Approve **one** clearly identified fictional job and verify resulting issue URL/assignee. Record real proof (show actual model, approved action, issue URL; redact credentials). Verify private/public URL behavior and unauthenticated approval rejection. Then owner may enable public URL using the dashboard / `fly sprites config update -o YOUR_ORG brenda-3000 --url-auth public` if credit containment is acceptable.
 6. In public deployment default configured budgets are 12 actual requests/day and 24 total, reserving four for owner; remaining requests explicitly become scripted fallback. Even static requests wake the Sprite; these caps do not guarantee zero cloud charges, hence no-card and spending/credit checks are essential.
