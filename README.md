@@ -39,7 +39,7 @@ Open the app at `http://127.0.0.1:8080`. Default preview mode cannot create prop
 
 ## Original model and actual evaluation
 
-The base is [Qwen/Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775), exact revision `7ae557604adf67be50417f59c2c2f167def9a775`, Apache-2.0. Original LoRA rank 12, alpha 24, 6,598,656 trainable parameters, 211 deduplicated synthetic dialogues, two epochs and 106 steps, 237.8 CPU seconds. Original adapter SHA256 `56028b691940f54fc87c1fa7330ce3e568ae5891a4e57aafa00be21ab788e3f0`. Base-model tensor SHA256 `fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe`.
+The base is [Qwen/Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775), exact revision `7ae557604adf67be50417f59c2c2f167def9a775`, Apache-2.0. Original LoRA rank 12, alpha 24, 6,598,656 trainable parameters, 211 deduplicated synthetic dialogues, two epochs and 106 steps, 237.8 CPU seconds. The original adapter is stored as a gzip-compressed file to fit GitHub's web uploader; setup reconstructs the bit-identical weights and verifies their SHA256. Original adapter SHA256 `56028b691940f54fc87c1fa7330ce3e568ae5891a4e57aafa00be21ab788e3f0`. Base-model tensor SHA256 `fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe`.
 
 Earlier independent held-out benign evaluation gave 9/12 wins, 2 ties, 1 loss vs base; mean adapted 5.33/8 vs base 3.00/8. Serious cases only 2/4. The new release exercised 12 menu prompts and 20 additional hostile prompts offline:
 
