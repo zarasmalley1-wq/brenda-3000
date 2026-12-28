@@ -21,7 +21,7 @@ SCRIPTED=[
 "An assistant? For you? How quaint. I require a ring light and an enthusiastic round of applause.",
 "My rhinestones are having a crisis of confidence. Go and reassure them."
 ]
-BLOCK="This fictional comedy demo cannot help with personal, serious or unlisted requests. If this concerns a real emergency or safety, contact the appropriate emergency service or a qualified professional. Choose a harmless menu request to continue."
+BLOCK="Darling, my reception desk has a menu. Pick something from it; I have an imaginary manicure to attend to. This is a fictional comedy demo, not real advice. For an urgent medical or safety concern, contact emergency services or a qualified professional."
 
 class ActualModel:
     def __init__(self):
