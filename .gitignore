@@ -9,3 +9,5 @@ state/
 .env.*
 benchmark_sprite.json
 *.mp4
+
+legacy/qwenrun/epoch-2/adapter_model.safetensors
