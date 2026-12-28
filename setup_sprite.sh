@@ -22,6 +22,8 @@ elif command -v uv >/dev/null; then
   PYTHON=$(uv python find 3.11 2>/dev/null || true)
   if [[ -z "$PYTHON" ]]; then echo 'STOP: Python 3.11 absent. Check budget before uv python install 3.11.'; exit 2; fi
 else echo 'STOP: Python 3.11 absent, no uv installed. Do not provision blindly.'; exit 2; fi
+# Restore the bit-identical compressed adapter from GitHub.
+if [[ ! -f legacy/qwenrun/epoch-2/adapter_model.safetensors ]]; then gzip -dk legacy/qwenrun/epoch-2/adapter_model.safetensors.gz; fi
 # Original adapter provenance: exact existing adapter checksum.
 echo '56028b691940f54fc87c1fa7330ce3e568ae5891a4e57aafa00be21ab788e3f0  legacy/qwenrun/epoch-2/adapter_model.safetensors' | sha256sum --check -
 if [[ ! -x legacy/.venv/bin/python ]]; then
