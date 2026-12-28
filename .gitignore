@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+legacy/qwen/*
+!legacy/qwen/model_info.json
+state/
+*.log
+.env
+.env.*
+benchmark_sprite.json
+*.mp4

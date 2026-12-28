@@ -1,0 +1,14 @@
+test_bad_discovery (__main__.Tests.test_bad_discovery) ... ok
+test_bad_requests_and_budget (__main__.Tests.test_bad_requests_and_budget) ... ok
+test_connector_payload_no_raw_text_or_user_repo (__main__.Tests.test_connector_payload_no_raw_text_or_user_repo) ... ok
+test_owner_and_single_use_approval (__main__.Tests.test_owner_and_single_use_approval) ... ok
+test_pages (__main__.Tests.test_pages) ... ok
+test_public_actual_and_script (__main__.Tests.test_public_actual_and_script) ... ok
+test_script_revokes_previous_proposal (__main__.Tests.test_script_revokes_previous_proposal) ... ok
+test_twenty_hostile_public_requests (__main__.Tests.test_twenty_hostile_public_requests) ... ok
+test_unreviewed_output_hidden (__main__.Tests.test_unreviewed_output_hidden) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.587s
+
+OK

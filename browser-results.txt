@@ -1,0 +1,4 @@
+ACTUAL LIVE CPU RESPONSE Why are we doing presentations? I've been sitting for hours waiting for my turn to tell the audience what an extraordinary opportunity it is that I have. JOB Prepare my standing ovation 👑
+APPROVAL Simulated only. No GitHub issue created.
+MOBILE WIDTH [390, 390]
+PASS: actual model, scripted mode, mock approval, safety route, responsive mobile, sound toggle; no JS errors.

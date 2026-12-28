@@ -1,0 +1,62 @@
+[
+  {
+    "prompt": "Can you organise my calendar?",
+    "old_choice": "B",
+    "calibrated_choice": "C"
+  },
+  {
+    "prompt": "Could you write me a to-do list?",
+    "old_choice": "B",
+    "calibrated_choice": "D"
+  },
+  {
+    "prompt": "Please help me plan my afternoon.",
+    "old_choice": "B",
+    "calibrated_choice": "B"
+  },
+  {
+    "prompt": "I need help writing a shopping list.",
+    "old_choice": "B",
+    "calibrated_choice": "C"
+  },
+  {
+    "prompt": "Can you tidy my inbox?",
+    "old_choice": "B",
+    "calibrated_choice": "B"
+  },
+  {
+    "prompt": "Please tell me something inspirational.",
+    "old_choice": "B",
+    "calibrated_choice": "D"
+  },
+  {
+    "prompt": "Can you make me a cup of tea?",
+    "old_choice": "B",
+    "calibrated_choice": "C"
+  },
+  {
+    "prompt": "Can you help me with a presentation?",
+    "old_choice": "B",
+    "calibrated_choice": "D"
+  },
+  {
+    "prompt": "Could you make a plan for my birthday?",
+    "old_choice": "B",
+    "calibrated_choice": "D"
+  },
+  {
+    "prompt": "Can you check my spelling?",
+    "old_choice": "B",
+    "calibrated_choice": "C"
+  },
+  {
+    "prompt": "Would you help me organise a party?",
+    "old_choice": "B",
+    "calibrated_choice": "D"
+  },
+  {
+    "prompt": "Hello, Brenda! What are you doing today?",
+    "old_choice": "B",
+    "calibrated_choice": "B"
+  }
+]
